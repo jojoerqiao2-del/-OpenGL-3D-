@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1751817311 source:d:\ÂëÂëÂëÂíÂëÂëÂë\cg final proj\main.cpp
+	<GL/glut.h>
+	<cmath>
+	"stb_image.h"
+
+1426320928 e:\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1426320928 e:\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1750325561 d:\ÂëÂëÂëÂíÂëÂëÂë\cg final proj\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
